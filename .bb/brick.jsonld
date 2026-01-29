@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "guidetopharmacology-interactions",
+  "schema:description": "The IUPHAR/BPS Guide to PHARMACOLOGY Interactions dataset provides a comprehensive collection of pharmacological target-ligand interactions. It maps ligands (drugs, small molecules, peptides, etc.) to their biological targets (GPCRs, Ion Channels, Nuclear Receptors, Enzymes, etc.) with associated quantitative activity data (e.g., Ki, IC50, Kd, EC50). This dataset is curated by the International Union of Basic and Clinical Pharmacology (IUPHAR) and the British Pharmacological Society (BPS). It is essential for drug discovery, identifying target profiles, and understanding mechanism of action. The data includes information on ligand structure, target classification, and interaction affinity. It covers human and other species targets.",
+  "schema:keywords": ["pharmacology", "interactions", "drug-targets", "ligands", "affinity", "IUPHAR", "BPS", "medicinal chemistry"],
+  "dcterms:license": "http://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

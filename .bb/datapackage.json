@@ -1,0 +1,100 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "Target",
+          "titles": "Target Name",
+          "dc:description": "Name of the biological target.",
+          "datatype": "string"
+        },
+        {
+          "name": "Target ID",
+          "titles": "Target ID",
+          "dc:description": "Internal ID for the target in Guide to Pharmacology.",
+          "datatype": "string"
+        },
+        {
+          "name": "Target Gene Symbol",
+          "titles": "Target Gene Symbol",
+          "dc:description": "Gene symbol of the target.",
+          "datatype": "string"
+        },
+        {
+          "name": "Target UniProt ID",
+          "titles": "Target UniProt ID",
+          "dc:description": "UniProt identifier for the target.",
+          "datatype": "string",
+          "propertyUrl": "http://purl.uniprot.org/core/id"
+        },
+        {
+          "name": "Target Species",
+          "titles": "Target Species",
+          "dc:description": "Species of the target (e.g., Human, Rat).",
+          "datatype": "string"
+        },
+        {
+          "name": "Ligand ID",
+          "titles": "Ligand ID",
+          "dc:description": "Internal ID for the ligand in Guide to Pharmacology.",
+          "datatype": "string"
+        },
+        {
+          "name": "Ligand",
+          "titles": "Ligand Name",
+          "dc:description": "Name of the ligand.",
+          "datatype": "string"
+        },
+        {
+          "name": "Ligand PubChem SID",
+          "titles": "Ligand PubChem SID",
+          "dc:description": "PubChem Substance ID for the ligand.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000140"
+        },
+        {
+          "name": "Action",
+          "titles": "Action",
+          "dc:description": "Type of pharmacological action (e.g., Inhibitor, Agonist).",
+          "datatype": "string"
+        },
+        {
+          "name": "Affinity Units",
+          "titles": "Affinity Units",
+          "dc:description": "Units for the affinity measurement (e.g., pKi, pIC50).",
+          "datatype": "string"
+        },
+        {
+          "name": "Affinity Median",
+          "titles": "Affinity Median",
+          "dc:description": "Median affinity value.",
+          "datatype": "number"
+        },
+        {
+          "name": "Original Affinity Units",
+          "titles": "Original Affinity Units",
+          "dc:description": "Original units of the affinity measurement.",
+          "datatype": "string"
+        },
+        {
+          "name": "Original Affinity Median nm",
+          "titles": "Original Affinity Median (nM)",
+          "dc:description": "Median affinity value in nanomolar.",
+          "datatype": "number"
+        },
+        {
+          "name": "PubMed ID",
+          "titles": "PubMed ID",
+          "dc:description": "PubMed Identifier for the reference.",
+          "datatype": "string",
+          "propertyUrl": "http://purl.obolibrary.org/obo/IAO_0000013"
+        }
+      ],
+      "primaryKey": null,
+      "aboutUrl": "http://example.org/interaction/{row}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
