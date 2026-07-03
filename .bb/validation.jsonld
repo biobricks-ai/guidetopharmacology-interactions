@@ -5,9 +5,9 @@
   },
   "@type": "prov:Entity",
   "schema:name": "guidetopharmacology-interactions validation report",
-  "prov:generatedAtTime": "2026-07-03T09:51:00Z",
+  "prov:generatedAtTime": "2026-07-03T10:10:42Z",
   "bb:validator": "tools/bb_validate.py",
-  "bb:verdict": "WARN",
+  "bb:verdict": "PASS",
   "bb:summary": {
     "n_parquet_files": 1,
     "total_rows": 24599,
@@ -254,10 +254,8 @@
     }
   ],
   "bb:datapackage_conformance": {
-    "issues": [
-      "data.parquet: columns in parquet not in datapackage: ['Action comment', 'Affinity High', 'Affinity Low', 'Approved', 'Assay Description', 'Endogenous', 'Ligand Context', 'Ligand Gene Symbol', 'Ligand Species', 'Ligand Subunit IDs', 'Ligand Type', 'Original Affinity High nm', 'Original Affinity Low nm', 'Original Affinity Relation', 'Patent Numbers', 'Primary Target', 'Receptor Site', 'Selectivity', 'Target Ensembl Gene ID', 'Target Ligand', 'Target Ligand Ensembl Gene ID', 'Target Ligand Gene Symbol', 'Target Ligand ID', 'Target Ligand PubChem SID', 'Target Ligand Subunit IDs', 'Target Ligand UniProt ID', 'Target Subunit IDs', 'Type', 'Webpage URLs', 'concentration Range']"
-    ],
-    "conforms": false
+    "issues": [],
+    "conforms": true
   },
   "bb:web_validation": {
     "generatedAtTime": "2026-07-03T00:00:00Z",
