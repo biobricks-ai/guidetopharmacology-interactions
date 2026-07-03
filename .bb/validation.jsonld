@@ -1,0 +1,313 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "prov:Entity",
+  "schema:name": "guidetopharmacology-interactions validation report",
+  "prov:generatedAtTime": "2026-07-03T09:51:00Z",
+  "bb:validator": "tools/bb_validate.py",
+  "bb:verdict": "WARN",
+  "bb:summary": {
+    "n_parquet_files": 1,
+    "total_rows": 24599,
+    "total_bytes": 979264,
+    "note": ""
+  },
+  "bb:deterministic_checks": [
+    {
+      "file": "data.parquet",
+      "path": "guidetopharmacology-interactions/brick/data.parquet",
+      "rows": 24599,
+      "cols": 44,
+      "bytes": 979264,
+      "columns": [
+        {
+          "name": "Target",
+          "type": "large_string"
+        },
+        {
+          "name": "Target ID",
+          "type": "double"
+        },
+        {
+          "name": "Target Subunit IDs",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Gene Symbol",
+          "type": "large_string"
+        },
+        {
+          "name": "Target UniProt ID",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ensembl Gene ID",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ligand",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ligand ID",
+          "type": "double"
+        },
+        {
+          "name": "Target Ligand Subunit IDs",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ligand Gene Symbol",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ligand UniProt ID",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ligand Ensembl Gene ID",
+          "type": "large_string"
+        },
+        {
+          "name": "Target Ligand PubChem SID",
+          "type": "double"
+        },
+        {
+          "name": "Target Species",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand ID",
+          "type": "int64"
+        },
+        {
+          "name": "Ligand",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand Type",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand Subunit IDs",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand Gene Symbol",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand Species",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand PubChem SID",
+          "type": "double"
+        },
+        {
+          "name": "Approved",
+          "type": "bool"
+        },
+        {
+          "name": "Type",
+          "type": "large_string"
+        },
+        {
+          "name": "Action",
+          "type": "large_string"
+        },
+        {
+          "name": "Action comment",
+          "type": "large_string"
+        },
+        {
+          "name": "Selectivity",
+          "type": "large_string"
+        },
+        {
+          "name": "Endogenous",
+          "type": "bool"
+        },
+        {
+          "name": "Primary Target",
+          "type": "bool"
+        },
+        {
+          "name": "concentration Range",
+          "type": "large_string"
+        },
+        {
+          "name": "Affinity Units",
+          "type": "large_string"
+        },
+        {
+          "name": "Affinity High",
+          "type": "double"
+        },
+        {
+          "name": "Affinity Median",
+          "type": "double"
+        },
+        {
+          "name": "Affinity Low",
+          "type": "double"
+        },
+        {
+          "name": "Original Affinity Units",
+          "type": "large_string"
+        },
+        {
+          "name": "Original Affinity Low nm",
+          "type": "double"
+        },
+        {
+          "name": "Original Affinity Median nm",
+          "type": "double"
+        },
+        {
+          "name": "Original Affinity High nm",
+          "type": "double"
+        },
+        {
+          "name": "Original Affinity Relation",
+          "type": "large_string"
+        },
+        {
+          "name": "Assay Description",
+          "type": "large_string"
+        },
+        {
+          "name": "Receptor Site",
+          "type": "large_string"
+        },
+        {
+          "name": "Ligand Context",
+          "type": "large_string"
+        },
+        {
+          "name": "PubMed ID",
+          "type": "large_string"
+        },
+        {
+          "name": "Webpage URLs",
+          "type": "large_string"
+        },
+        {
+          "name": "Patent Numbers",
+          "type": "large_string"
+        }
+      ],
+      "null_fraction": {
+        "Target": 0.022928,
+        "Target ID": 0.022928,
+        "Target Subunit IDs": 0.983129,
+        "Target Gene Symbol": 0.058254,
+        "Target UniProt ID": 0.057319,
+        "Target Ensembl Gene ID": 0.06232,
+        "Target Ligand": 0.987479,
+        "Target Ligand ID": 0.987479,
+        "Target Ligand Subunit IDs": 0.999797,
+        "Target Ligand Gene Symbol": 0.988658,
+        "Target Ligand UniProt ID": 0.989065,
+        "Target Ligand Ensembl Gene ID": 0.988739,
+        "Target Ligand PubChem SID": 0.987479,
+        "Target Species": 0.004106,
+        "Ligand ID": 0.0,
+        "Ligand": 0.0,
+        "Ligand Type": 0.0,
+        "Ligand Subunit IDs": 0.99687,
+        "Ligand Gene Symbol": 0.952274,
+        "Ligand Species": 0.952153,
+        "Ligand PubChem SID": 0.005447,
+        "Approved": 0.0,
+        "Type": 0.038091,
+        "Action": 0.071588,
+        "Action comment": 0.94577,
+        "Selectivity": 0.166673,
+        "Endogenous": 0.0,
+        "Primary Target": 0.0,
+        "concentration Range": 0.990203,
+        "Affinity Units": 0.0,
+        "Affinity High": 0.884629,
+        "Affinity Median": 0.222326,
+        "Affinity Low": 0.884629,
+        "Original Affinity Units": 0.17643,
+        "Original Affinity Low nm": 0.961868,
+        "Original Affinity Median nm": 0.432091,
+        "Original Affinity High nm": 0.961868,
+        "Original Affinity Relation": 0.181511,
+        "Assay Description": 0.798325,
+        "Receptor Site": 0.986585,
+        "Ligand Context": 0.995975,
+        "PubMed ID": 0.131144,
+        "Webpage URLs": 0.950039,
+        "Patent Numbers": 0.956096
+      },
+      "all_null_columns": [],
+      "sample_rows": 24599,
+      "sample_dup_fraction": 0.0002,
+      "sample_constant_columns": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ],
+  "bb:datapackage_conformance": {
+    "issues": [
+      "data.parquet: columns in parquet not in datapackage: ['Action comment', 'Affinity High', 'Affinity Low', 'Approved', 'Assay Description', 'Endogenous', 'Ligand Context', 'Ligand Gene Symbol', 'Ligand Species', 'Ligand Subunit IDs', 'Ligand Type', 'Original Affinity High nm', 'Original Affinity Low nm', 'Original Affinity Relation', 'Patent Numbers', 'Primary Target', 'Receptor Site', 'Selectivity', 'Target Ensembl Gene ID', 'Target Ligand', 'Target Ligand Ensembl Gene ID', 'Target Ligand Gene Symbol', 'Target Ligand ID', 'Target Ligand PubChem SID', 'Target Ligand Subunit IDs', 'Target Ligand UniProt ID', 'Target Subunit IDs', 'Type', 'Webpage URLs', 'concentration Range']"
+    ],
+    "conforms": false
+  },
+  "bb:web_validation": {
+    "generatedAtTime": "2026-07-03T00:00:00Z",
+    "validator": "agentic-web",
+    "confidence": "HIGH",
+    "expected_scale": "~20,000-25,000+ curated quantitative ligand-target interactions (all interaction data; ~13,500 ligands, ~2,365 targets)",
+    "actual_scale": "24,599 rows x 44 cols",
+    "scale_verdict": "consistent",
+    "table_column_check": "PASS - OmnipathR guide2pharma reference confirms exact schema: target, target_id, target_gene_symbol, target_uniprot_id, target_ensembl_gene_id, ligand_id, ligand + 37 more variables = 44 cols, matching brick. Affinity Median (78% populated), Affinity Units (100%, valid pIC50/pKi/pEC50/pKd/pKd/pKB/pA2), Affinity High/Low, Action (93% populated), Ligand+Target ids all present and populated.",
+    "spot_checks": [
+      {
+        "claim": "interactions.csv carries affinity_median + affinity_units columns",
+        "source": "guidetopharmacology.org download.jsp + OmnipathR guide2pharma_download",
+        "web_value": "interactions.csv = all interaction data for ligands and targets, with quantitative affinity fields",
+        "local_value": "Affinity Median present (null_frac 0.22), Affinity Units 100% populated with pIC50/pKi/pEC50/pKd/pKB/pA2",
+        "match": true
+      },
+      {
+        "claim": "column schema is target/ligand ids + affinity + action, ~44 fields",
+        "source": "OmnipathR guide2pharma_download reference",
+        "web_value": "target, target_id, target_gene_symbol, target_uniprot_id, target_ensembl_gene_id, ligand_id, ligand + 37 more = 44 cols",
+        "local_value": "44 columns, exact matching names (Target, Target ID, Target Gene Symbol, Target UniProt ID, Target Ensembl Gene ID, Ligand ID, Ligand, ...)",
+        "match": true
+      },
+      {
+        "claim": "action vocabulary (agonist/antagonist/inhibition etc.)",
+        "source": "GtoPdb GtoPdb interaction data model",
+        "web_value": "controlled action terms: Agonist, Antagonist, Inhibition, Full/Partial agonist, Inverse agonist, Binding",
+        "local_value": "Inhibition(8081), Antagonist(4960), Full agonist(3718), Agonist(2809), Binding(985)...",
+        "match": true
+      }
+    ],
+    "warning_assessments": [
+      {
+        "warning": "datapackage_conformance conforms=false (columns in parquet not in datapackage schema)",
+        "assessment": "benign",
+        "note": "Extra columns are genuine GtoPdb interactions.csv fields absent from the datapackage descriptor; a metadata/descriptor gap, not a data defect. All parquet columns are authentic source columns."
+      },
+      {
+        "warning": "Affinity Median null_fraction 0.22",
+        "assessment": "expected",
+        "note": "~78% populated is consistent with GtoPdb: not every curated interaction has a quantitative median affinity; qualitative/binding rows lack it."
+      }
+    ],
+    "red_flags": [],
+    "sources": [
+      "https://www.guidetopharmacology.org/download.jsp",
+      "https://r.omnipathdb.org/reference/guide2pharma_download.html",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702778/"
+    ],
+    "notes": "Scale (24,599), 44-column schema, and key columns (ligand, target, affinity_median/units/high/low, action) all corroborated by GtoPdb download docs and the OmnipathR loader reference. Current GtoPdb version 2026.2 (quarterly cadence); brick derived from 2024 interactions.csv per provenance. Only non-fatal issue is the datapackage descriptor omitting 30 columns. Confidence HIGH, scale consistent."
+  }
+}
