@@ -10,15 +10,15 @@ stages:
     outs:
     - path: download/interactions.csv
       hash: md5
-      md5: d34e9161c4723e76640d4d75d8865bdc
-      size: 7216765
+      md5: f77412cf4d25572261516484a1f9cc83
+      size: 7435365
   build:
     cmd: python stages/02_build.py
     deps:
     - path: download/interactions.csv
       hash: md5
-      md5: d34e9161c4723e76640d4d75d8865bdc
-      size: 7216765
+      md5: f77412cf4d25572261516484a1f9cc83
+      size: 7435365
     - path: stages/02_build.py
       hash: md5
       md5: 375f0b35d0dc285c7ae7c00075d630e7
@@ -26,5 +26,5 @@ stages:
     outs:
     - path: brick/data.parquet
       hash: md5
-      md5: a7621724462042bae8cf6eb15ab133af
-      size: 934049
+      md5: 01a533c3b23c7404f68d0a924d6c643c
+      size: 979264
