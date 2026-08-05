@@ -1,0 +1,48 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/guidetopharmacology-interactions",
+  "dcterms:title": "IUPHAR/BPS Guide to PHARMACOLOGY - Interactions",
+  "dcterms:description": "The IUPHAR/BPS Guide to PHARMACOLOGY 'Interactions' dataset: target-ligand interactions mapping ligands (drugs, small molecules, peptides) to biological targets (GPCRs, ion channels, nuclear receptors, enzymes) with quantitative activity data (Ki, IC50, Kd, EC50). The brick downloads https://www.guidetopharmacology.org/DATA/interactions.csv and repackages it as a parquet brick.",
+  "dcterms:license": [
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://opendatacommons.org/licenses/odbl/1-0/"
+  ],
+  "dcterms:creator": "IUPHAR/BPS Guide to PHARMACOLOGY Curation Team",
+  "dcterms:publisher": "IUPHAR/BPS Guide to PHARMACOLOGY",
+  "dcterms:identifier": "https://www.guidetopharmacology.org/DATA/interactions.csv",
+  "dcterms:bibliographicCitation": "Armstrong JF, Faccenda E, Harding SD, et al. The IUPHAR/BPS Guide to PHARMACOLOGY in 2020. Nucleic Acids Res. 2020;48(D1):D1006-D1021.",
+  "biobricks:licenseName": "CC BY-SA 4.0 (content) + ODbL 1.0 (database)",
+  "biobricks:licenseClass": "share-alike",
+  "biobricks:merckCommercialUse": "conditional",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://www.guidetopharmacology.org/DATA/interactions.csv\"",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/brick.jsonld",
+      "quote": "\"dcterms:license\": \"http://creativecommons.org/licenses/by/4.0/\"",
+      "confidence": "low"
+    },
+    {
+      "source": "https://www.guidetopharmacology.org/about.jsp",
+      "quote": "The Guide to PHARMACOLOGY database is licensed under the Open Data Commons Open Database License (ODbL). Its contents are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Annotated by Claude licensing-provenance agent. Download stage pulls interactions.csv directly from guidetopharmacology.org. The repo's own .bb/brick.jsonld and provenance.jsonld claim CC BY 4.0, but this is INCORRECT: the authoritative GtoPdb about/license page states the database is ODbL 1.0 and its contents CC BY-SA 4.0 - both share-alike. Governing class corrected to share-alike; commercial use allowed but with attribution + share-alike obligations, hence conditional. Note this brick (guidetopharmacology-interactions) covers the full interactions.csv; the sibling brick guide-to-pharmacology-interactions covers only approved_drug_detailed_interactions.csv. Human reviewer should reconcile the mislabeled CC BY 4.0 in the repo metadata.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://www.guidetopharmacology.org/DATA/interactions.csv",
+      "dcterms:title": "Guide to PHARMACOLOGY Interactions",
+      "dcterms:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dcat:downloadURL": "https://www.guidetopharmacology.org/DATA/interactions.csv",
+      "dcat:landingPage": "https://www.guidetopharmacology.org/download.jsp",
+      "dcterms:publisher": "IUPHAR/BPS Guide to PHARMACOLOGY"
+    }
+  ]
+}
